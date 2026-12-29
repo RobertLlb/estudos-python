@@ -24,17 +24,10 @@ unindo experiência industrial com desenvolvimento de software.
 ```bash
 pip install -r requirements.txt
 python tarefas.py
+```
+
 
 Progresso
  - Semana 1: Python essencial, Git/GitHub, arquivos, CSV e primeira API
  - Semana 2: aprofundar Python e começar banco de dados
  - Mês 2: IA aplicada com APIs de modelos de linguagem
-
-O `#` é título, `##` é subtítulo, a tabela usa `|` para separar colunas e `- [x]` é caixinha marcada. O GitHub transforma isso numa página bonita automaticamente.
-
-Salva, publica e me manda o resultado:
-
-
-git add .
-git commit -m "Dia 7: README como vitrine da Semana 1"
-git push
